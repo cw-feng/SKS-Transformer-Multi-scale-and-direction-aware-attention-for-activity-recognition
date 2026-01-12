@@ -1,0 +1,1 @@
+# SKS-Transformer-Multi-scale-and-direction-aware-attention-for-activity-recognition
